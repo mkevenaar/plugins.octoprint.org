@@ -92,3 +92,6 @@ fullscreen:
 arc_welder:
   user: Thynix
   pip: https://github.com/Thynix/ArcWelderPlugin/archive/{target_version}.zip
+webdavbackup:
+  user: mkevenaar
+  pip: https://github.com/mkevenaar/OctoPrint-WebDavBackup/releases/download/{target_version}/release.zip
